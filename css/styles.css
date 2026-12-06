@@ -329,6 +329,19 @@ progress::-webkit-progress-value {
 
 }
 
+@media (max-width: 600px) {
+
+    .navigation ul {
+        flex-direction: column;
+    }
+
+    .navigation a {
+        padding: 10px;
+    }
+
+
+}
+
 /*****************************************************************
  FOOTER KAIKILLE SIVUILLE
  ******************************************************************/
